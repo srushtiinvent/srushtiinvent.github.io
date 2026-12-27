@@ -1,0 +1,5 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- The "SN" logo mark from the site header: soft blue tile, ink border, ink letters. -->
+<rect x="3" y="3" width="58" height="58" rx="15" fill="#E2E8F2" stroke="#0F1B2D" stroke-width="4"/>
+<text x="32" y="42.5" font-family="'Bricolage Grotesque', ui-sans-serif, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-1" fill="#0F1B2D" text-anchor="middle">SN</text>
+</svg>
