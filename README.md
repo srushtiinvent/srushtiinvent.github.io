@@ -1,3 +1,3 @@
 # srushtiinvent.github.io
 
-Root page for srushtiinvent.github.io. It gives the domain a homepage named "Srushti Nerkar" (so Google shows that as the site name) and links to the portfolio at /Srushti-Nerkar/ and TraceFlow at /traceflow/.
+The portfolio now lives at https://srushtinerkar.dev. This root page redirects there, so search engines merge the old address into the new domain. TraceFlow is still served from this account at /traceflow/.

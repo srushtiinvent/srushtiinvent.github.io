@@ -4,91 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Srushti Nerkar · Software Engineer</title>
-    <meta name="description" content="Srushti Nerkar builds backends, full-stack apps and AI tools, like an LLM gateway in Go and a self-checking text-to-SQL engine. LeetCode Guardian, 4 granted patents." />
-    <meta name="author" content="Srushti Nerkar" />
-    <meta name="robots" content="index, follow" />
+    <!-- The portfolio moved to its own domain. This page sends visitors there straight away,
+         and the canonical link plus the instant refresh tell Google to merge this page into it. -->
+    <link rel="canonical" href="https://srushtinerkar.dev/" />
+    <meta http-equiv="refresh" content="0; url=https://srushtinerkar.dev/" />
     <meta name="google-site-verification" content="Hr77M_5Qc0eEzvYSP3fXUHH5S9UrBsbwrQpcKpnX8OI" />
-    <link rel="canonical" href="https://srushtiinvent.github.io/" />
-    <meta property="og:site_name" content="Srushti Nerkar" />
-    <meta property="og:title" content="Srushti Nerkar · Software Engineer" />
-    <meta property="og:description" content="Backends, full-stack apps and AI tools that ship. LeetCode Guardian · 4 granted patents · MNIT Jaipur 2026." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://srushtiinvent.github.io/" />
-    <meta property="og:image" content="https://srushtiinvent.github.io/Srushti-Nerkar/images/srushti.jpg" />
-    <meta name="theme-color" content="#F7F9FC" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0A0E16" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
-    <!-- Tells Google this whole site is "Srushti Nerkar", so results stop saying "GitHub Pages documentation". -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "Srushti Nerkar",
-        "alternateName": ["Srushti Nerkar Portfolio", "SN"],
-        "url": "https://srushtiinvent.github.io/"
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Srushti Nerkar",
-        "url": "https://srushtiinvent.github.io/Srushti-Nerkar/",
-        "image": "https://srushtiinvent.github.io/Srushti-Nerkar/images/srushti.jpg",
-        "jobTitle": "Software Engineer",
-        "homeLocation": { "@type": "Place", "name": "Nashik, Maharashtra, India" },
-        "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN" },
-        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Malaviya National Institute of Technology Jaipur", "alternateName": "MNIT Jaipur" },
-        "sameAs": [
-          "https://github.com/srushtiinvent",
-          "https://www.linkedin.com/in/srushti-nerkar-58034827b/",
-          "https://leetcode.com/u/Srushti_1004/"
-        ]
-      }
-    </script>
-
+    <script>location.replace('https://srushtinerkar.dev/' + location.search + location.hash);</script>
     <style>
-      :root { --bg: #F7F9FC; --panel: #FFFFFF; --ink: #0F1B2D; --text: #24324A; --muted: #5B6B84; --line: #D9E1EC; --pen: #2C4F8C; --on-pen: #FFFFFF; --grid: rgba(15, 27, 45, .05); }
-      @media (prefers-color-scheme: dark) {
-        :root { --bg: #0A0E16; --panel: #121A28; --ink: #EAF1FB; --text: #C9D4E5; --muted: #8A99B2; --line: #26324A; --pen: #6EA8FF; --on-pen: #08111F; --grid: rgba(234, 241, 251, .04); }
-      }
-      * { box-sizing: border-box; margin: 0; }
-      body { min-height: 100vh; display: grid; place-items: center; padding: 2rem 1.25rem; background: var(--bg); color: var(--text);
-        background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 28px 28px;
-        font: 400 1rem/1.6 ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; }
-      main { width: min(560px, 100%); text-align: center; }
-      .mark { display: inline-grid; place-items: center; width: 64px; height: 64px; border-radius: 16px; border: 2.5px solid var(--ink); background: var(--panel);
-        color: var(--ink); font: 800 1.5rem 'Bricolage Grotesque', sans-serif; letter-spacing: -.03em; box-shadow: 3px 3px 0 var(--ink); }
-      h1 { margin-top: 1.4rem; font: 800 clamp(2.2rem, 7vw, 3.2rem)/1.05 'Bricolage Grotesque', sans-serif; letter-spacing: -.035em; color: var(--ink); }
-      .role { margin-top: .6rem; font: 500 .85rem 'JetBrains Mono', monospace; color: var(--muted); }
-      p.lede { margin-top: 1.1rem; font-size: 1.05rem; }
-      .go { display: inline-flex; align-items: center; gap: .5rem; margin-top: 1.8rem; padding: .85rem 1.5rem; border: 2px solid var(--ink); border-radius: 12px;
-        background: var(--pen); color: var(--on-pen); font-weight: 700; text-decoration: none; box-shadow: 3px 3px 0 var(--ink); transition: transform .12s, box-shadow .12s; }
-      .go:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--ink); }
-      .go:focus-visible, nav a:focus-visible { outline: 2px solid var(--pen); outline-offset: 3px; }
-      nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.4rem; margin-top: 1.6rem; }
-      nav a { color: var(--text); font-weight: 600; font-size: .95rem; text-decoration: underline; text-decoration-color: var(--line); text-decoration-thickness: 2px; text-underline-offset: 5px; }
-      nav a:hover { color: var(--pen); text-decoration-color: var(--pen); }
-      @media (prefers-reduced-motion: reduce) { .go { transition: none; } }
+      body { min-height: 100vh; display: grid; place-items: center; margin: 0; padding: 2rem; background: #F7F9FC; color: #24324A; font: 400 1rem/1.6 ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; text-align: center; }
+      a { color: #2C4F8C; font-weight: 700; }
+      @media (prefers-color-scheme: dark) { body { background: #0A0E16; color: #C9D4E5; } a { color: #6EA8FF; } }
     </style>
   </head>
   <body>
-    <main>
-      <span class="mark" aria-hidden="true">SN</span>
-      <h1>Srushti Nerkar</h1>
-      <p class="role">Software engineer · MNIT Jaipur ’26</p>
-      <p class="lede">I build backends, full-stack apps and AI tools, from an LLM gateway in Go to a text-to-SQL engine that checks its own answers.</p>
-      <a class="go" href="/Srushti-Nerkar/">See my portfolio <span aria-hidden="true">→</span></a>
-      <nav aria-label="More links">
-        <a href="/traceflow/">TraceFlow</a>
-        <a href="https://github.com/srushtiinvent">GitHub</a>
-        <a href="https://www.linkedin.com/in/srushti-nerkar-58034827b/">LinkedIn</a>
-        <a href="mailto:srushti.invent@gmail.com">Email</a>
-      </nav>
-    </main>
+    <p>My portfolio has moved to <a href="https://srushtinerkar.dev/">srushtinerkar.dev</a>.</p>
   </body>
 </html>

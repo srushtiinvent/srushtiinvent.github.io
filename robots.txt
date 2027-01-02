@@ -1,5 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://srushtiinvent.github.io/sitemap.xml
-Sitemap: https://srushtiinvent.github.io/Srushti-Nerkar/sitemap.xml
